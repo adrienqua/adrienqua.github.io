@@ -24,7 +24,7 @@ function App() {
             easing: "ease-in-out",
             once: false,
         })
-    }, [])
+    }, []) 
 
     return (
         <div className="overflow-hidden">

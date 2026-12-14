@@ -12,7 +12,7 @@ export default function About({ aboutRef, stackRef }: AboutProps) {
     const datas = {
         name: "Adrien <br> Quacchia",
         description:
-            "Actuellement Software Engineer Fullstack chez Meilleursbiens, je conçois et fais évoluer des applications web de bout en bout (React/Next.js, Node.js, Laravel) tout en développant des solutions d'automatisation et des agents IA (OpenAI, Claude, n8n) pour fluidifier les processus métier. Je m'intéresse également au déploiement d'infrastructures (Docker, CI/CD, Terraform, AWS). Je recherche à allier robustesse technique et gains de productivité grâce à l'IA et à l'automatisation.",
+            "Actuellement Développeur Fullstack chez Meilleursbiens, je conçois et fais évoluer des applications web de bout en bout (React/Next.js, Node.js, Laravel) tout en développant des solutions d'automatisation et des agents IA (OpenAI, Claude, n8n) pour fluidifier les processus métier. Je m'intéresse également au déploiement d'infrastructures (Docker, CI/CD, Terraform, AWS). Je recherche à allier robustesse technique et gains de productivité grâce à l'IA et à l'automatisation.",
         img: "/img/photo.png",
         imgAlt: "photo",
     }
@@ -49,7 +49,7 @@ export default function About({ aboutRef, stackRef }: AboutProps) {
                                     sequence={[
                                         "Software Engineer Fullstack",
                                         3500,
-                                        "Automatisation & IA",
+                                        "Software Engineer Automatisation & IA",
                                         4500,
                                         "Software Engineer Fullstack",
                                         4000,
